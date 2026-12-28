@@ -1,0 +1,50 @@
+# macOS, Windows, Linux
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.Trash-*
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+*.pem
+*.key
+
+# Dependencies and generated output
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/cache/
+dist/
+build/
+.cache/
+.parcel-cache/
+.vite/
+*.tsbuildinfo
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+
+# Tests, logs and temporary files
+coverage/
+playwright-report/
+test-results/
+*.log
+*.tmp
+*.bak
+tmp/
+__pycache__/
+.venv/
